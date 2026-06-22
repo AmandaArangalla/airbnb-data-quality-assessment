@@ -310,7 +310,7 @@ Generative AI tools were used to assist with documentation refinement, report st
 
 ## Author
 
-**Glamour**
+**Amanda**
 
 Expernetic Data Engineering Assignment
 =======
